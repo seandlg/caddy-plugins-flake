@@ -1,14 +1,14 @@
 {
-  "cloudflare": "sha256-tubXIDCJnO2mvdnPlZclwDhNGaeeYLSt7lnni3+pXDo=",
-  "route53": "sha256-/G82qaQUcNaCSmSHWnyOIYbK+K6oHHUHWEpR+4lke54=",
-  "gandi": "sha256-DIxYAxf9aUtAhVZsRMT0G3PpucEWi4HTE+x6iMCeuR0=",
-  "digitalocean": "sha256-TaZjiPUZDO8CqccdBZPLoJSND9cLYPgKCHNo6Qp9lBo=",
-  "duckdns": "sha256-IJkUtJc9Gz9WnHyBmHXTjXI6K1wyHQoVRRP8l3A3na0=",
-  "ratelimit": "sha256-cpFEax7/ZskEWn4Ka20vOwR9+3Us4rrRZH3anUK708I=",
-  "dynamicdns": "sha256-MYbyluFL+CJM00pAUVm+/XukC7d/kJAVsbgY8NLGQ/c=",
-  "security": "sha256-DKuYSDleJfcmVeneA9/ksjJDIvUtY7tykVZssx694BA=",
-  "l4": "sha256-FwGmHobFqBkEI7LN/YaPsL0t+dJn8uZMhCp9asDEsYw=",
-  "cache": "sha256-ncBYX7BLiEsXBH3sFC9nf4d7Cu/IunZ+Rnd1zF2QXuc=",
-  "waf": "sha256-jThgagbc7CI9WdbZHvzpFiJscf848zogue/cS8esRZY=",
-  "full": "sha256-4CuB+xZ3ZT8E3tQuv+2RH0/anPWvXw6YKkSSPqVzSQQ="
+  "cloudflare": "sha256-i43rOra4tvTQJzl9Zw+yQTLYwt37XxJWzsU9YG9Jev8=",
+  "route53": "sha256-qUpdOKjRPyEXcuorueItJdF5tsj7rXg+KbbBMhD08N8=",
+  "gandi": "sha256-bJiWjBriJHUc0NwfEuXUd+9klbOl1gqJKT+YxgXu/lg=",
+  "digitalocean": "sha256-rgovf0/Pfpoj2MkaI/6s1TZ6ymBcN+FwKK2snwrGET0=",
+  "duckdns": "sha256-nRCfz4tNTP6wQZShcFzZX7y3r8T71gq8WEQZ4MViY7U=",
+  "ratelimit": "sha256-iRA9+vr0YCK8UDG6PnzOHRj+J1p+B1C8EuSRoh0ILPc=",
+  "dynamicdns": "sha256-vDPE6LFRPUBSCf+yLsuvoINFZv75KUvYLU1Pd9IHO8g=",
+  "security": "sha256-YnPm7rINNEZqbeabb+3wlododqr48jqXm5IMd0J8qPc=",
+  "l4": "sha256-kQXG/LLA+PDQTq25U/h+aG02xvqRt/j+F1nNny7CRu8=",
+  "cache": "sha256-yh1TKyHPHsnoNMFt6T6G3cP7l44S6jeJccovVJxmoD0=",
+  "waf": "sha256-HcFQJewrz21hwhjycs+ijZuUlCc3eqtWk3g4bkeZcag=",
+  "full": "sha256-6Ti5z8HIku/BUdei6Fqr9hxVgo2hxkZds6/tZSmki7g="
 }
